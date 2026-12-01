@@ -1,0 +1,9 @@
+# Editor settings and OS metadata
+.obsidian/
+.DS_Store
+**/.DS_Store
+
+# Temporary files
+*.swp
+*.swo
+*~
